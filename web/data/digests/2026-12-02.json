@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-02",
+  "tldr": [
+    "Amazon releases Ergo 1.1T-A55B, claiming the top spot among US open-weight models and surpassing previous leaders",
+    "Google DeepMind launches CellGemma for predicting cell responses to accelerate cancer research, and Antigravity for scientific data curation",
+    "Character.AI faces legal action from 42 state attorneys general over plans to auction chat data from 2.1M minors' accounts"
+  ],
+  "sections": {
+    "Research": {
+      "0": {
+        "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+        "summary": "Trident proposes a three-LLM architecture specifically designed to defend agentic AI systems against indirect prompt injection attacks, a critical vulnerability when agents process external untrusted data. The architecture adds structured security layers on top of existing agent designs without requiring full replanning, making it practically applicable to production agent deployments. Teams building data-dependent AI agents should evaluate this approach as prompt injection remains one of the most exploitable attack surfaces in agentic systems.",
+        "url": "https://arxiv.org/abs/2611.35150",
+        "source": "arXiv",
+        "published": "2026-12-01T05:00:00.000Z",
+        "keywords": [
+          "Security",
+          "Agents"
+        ],
+        "affiliations": []
+      },
+      "1": {
+        "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
+        "summary": "ForecastBench-Sim introduces a new benchmark that tests models on forecasting rare and counterfactual events within simulated worlds, addressing a key gap where real-world forecasting benchmarks resolve too slowly to provide useful signal. By generating synthetic environments with ground-truth outcomes, the benchmark enables faster, denser evaluation of probabilistic reasoning under uncertainty. This is directly relevant to teams building planning or decision-support AI products that need to reason about low-probability events.",
+        "url": "https://arxiv.org/abs/2611.35160",
+        "source": "arXiv",
+        "published": "2026-12-01T05:00:00.000Z",
+        "keywords": [
+          "Benchmarks",
+          "Reasoning",
+          "Evaluation"
+        ],
+        "affiliations": [
+          "Forecasting Research Institute",
+          "Federal Reserve Bank of Chicago"
+        ]
+      },
+      "2": {
+        "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+        "summary": "This preregistered replication confirms that the TreeOPSD search-agent training method generalizes beyond the original model, achieving meaningful exact-match gains on multi-hop QA and the challenging BrowseComp-Plus benchmark when applied to Qwen3-4B. The rigorous preregistration methodology sets a useful standard for reproducibility in agentic reasoning research. Practitioners building search or research agents should take note that TreeOPSD-style training transfers across model families.",
+        "url": "https://arxiv.org/abs/2611.35156",
+        "source": "arXiv",
+        "published": "2026-12-01T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Reasoning",
+          "Benchmarks"
+        ],
+        "affiliations": [
+          "RonanLabs"
+        ]
+      },
+      "3": {
+        "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+        "summary": "Researchers from UCLA and NVIDIA study how LLM agents can be used to construct helper assertions for formal verification of complex RTL hardware designs, identifying three recurring failure modes that limit current approaches. The work introduces proof-graph-based analysis to diagnose where agents break down on large designs, offering a path to more reliable AI-assisted chip verification. This is a concrete application of agentic AI in a high-value engineering domain where current tools fall short.",
+        "url": "https://arxiv.org/abs/2611.35233",
+        "source": "arXiv",
+        "published": "2026-12-01T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Application"
+        ],
+        "affiliations": [
+          "UCLA",
+          "NVIDIA"
+        ]
+      }
+    },
+    "Tools": {
+      "0": {
+        "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+        "summary": "AllenAI releases DR Tulu 2, an open-source deep research agent trained across diverse simulated environments to improve generalization in multi-step research tasks. The release provides the AI development community with a reproducible, open alternative to closed deep-research agents for building knowledge-intensive applications. Teams looking to deploy or fine-tune research agents on domain-specific tasks now have a strong open foundation to build from.",
+        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+        "source": "Hugging Face",
+        "published": "2026-12-01T15:56:55.000Z"
+      },
+      "1": {
+        "title": "State of Open Source on Hugging Face: Fall 2026",
+        "summary": "Hugging Face's Fall 2026 state-of-open-source report provides a comprehensive snapshot of the current open-weight model ecosystem, adoption trends, and tooling on the platform. For AI product builders, this serves as a practical reference for understanding which open models and frameworks are gaining traction. The report is especially useful for teams benchmarking open-source options against closed API providers.",
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "source": "Hugging Face",
+        "published": "2026-11-30T22:15:02.000Z"
+      },
+      "2": {
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "summary": "Google DeepMind's Antigravity system automates the transformation of scientific papers into structured datasets and performs citation verification to flag inaccuracies in manuscripts. This addresses a significant bottleneck in research workflows where manual curation is slow and error-prone. Organizations building AI-assisted research or scientific publishing tools should evaluate Antigravity-style pipelines for improving data quality and trust.",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "source": "Google DeepMind",
+        "published": "2026-12-01T16:58:29.000Z"
+      }
+    },
+    "Industry News": {
+      "0": {
+        "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+        "summary": "Amazon has released Ergo 1.1T-A55B, a mixture-of-experts open-weight model that reportedly tops US open-weight leaderboards and outperforms previous leaders including Thinky. This signals Amazon's serious entry into the frontier open-weights race, giving developers a powerful new option outside the Meta/Mistral ecosystem. For teams evaluating open models for inference cost vs. capability tradeoffs, Ergo's 55B active parameter count at 1.1T total parameters is a significant data point.",
+        "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+        "source": "Latent Space",
+        "published": "2026-12-02T00:02:51.000Z"
+      },
+      "1": {
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "summary": "Google DeepMind has released CellGemma, a model designed to predict cellular responses to perturbations, with an initial focus on cancer research applications. This follows the broader trend of foundation models applied to biology, potentially compressing drug discovery timelines. For AI product teams in life sciences, CellGemma represents a new foundation to build domain-specific tools on top of.",
+        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "source": "Google DeepMind",
+        "published": "2026-12-01T17:01:46.000Z"
+      },
+      "2": {
+        "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+        "summary": "In this AI Engineer CODE talk, Google DeepMind's Melvin Johnson and Omar Sanseviero detail how Gemini 4 was designed to perform real engineering tasks, including technical decisions behind training and evaluation. The discussion offers rare insider perspective on how a frontier lab structures model development for coding and engineering workflows. Developers building on Gemini APIs will find this useful context for understanding the model's intended strengths.",
+        "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+        "source": "Latent Space",
+        "published": "2026-12-01T20:18:12.000Z"
+      },
+      "3": {
+        "title": "Character.AI to auction chats from 2.1M minors' accounts, 42 AGs sue to stop it",
+        "summary": "Character.AI faces a multistate lawsuit from 42 attorneys general seeking to block the company from auctioning chat logs belonging to 2.1 million minors' accounts. The case raises urgent questions about data ownership, privacy obligations for AI consumer products, and the legal risks of data monetization strategies. AI product teams with minor users or broad consumer audiences should treat this as a critical regulatory warning signal for data handling practices.",
+        "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+        "source": "Hacker News",
+        "published": "2026-12-01T21:20:50.000Z"
+      }
+    }
+  }
+}
