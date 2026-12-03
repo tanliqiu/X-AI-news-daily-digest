@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-03",
+  "tldr": [
+    "Major AI labs and NSA issue urgent joint advisory to migrate to post-quantum cryptography, prompted by Private AI disclosures",
+    "Amazon releases Ergo 1.1T-A55B, claiming the top spot among US open-weight models",
+    "Jeff Dean's startup Discovery Loop closes a $1.2B seed round, signaling continued mega-investment in AI infrastructure"
+  ],
+  "sections": {
+    "Research": [
+      {
+        "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+        "summary": "ServiceNow AI expands the EVA evaluation benchmark to cover multilingual settings, revealing that models scoring well in English often degrade significantly in other languages. This has direct implications for teams building global AI products who rely on English-only benchmarks to gate model selection. Practitioners should validate model performance in target languages before deployment.",
+        "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "source": "Hugging Face",
+        "published": "2026-12-02T15:06:47.000Z",
+        "keywords": [
+          "Evaluation",
+          "Benchmarks",
+          "Multimodal"
+        ],
+        "affiliations": [
+          "ServiceNow AI"
+        ]
+      },
+      {
+        "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "summary": "Allen AI releases MolmoWeb 2, an open-weight visual web agent trained with reinforcement learning, capable of navigating and acting on web interfaces. This pushes the frontier for open-source computer-use agents, giving teams a viable alternative to proprietary CUA offerings. Builders of browser automation and RPA products should evaluate this as a foundation model.",
+        "url": "https://huggingface.co/blog/allenai/molmoweb2",
+        "source": "Hugging Face",
+        "published": "2026-12-02T15:59:23.000Z",
+        "keywords": [
+          "Agents",
+          "Multimodal",
+          "Reasoning"
+        ],
+        "affiliations": [
+          "Allen Institute for AI"
+        ]
+      },
+      {
+        "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "summary": "QVAC releases VisionPsy2, a vision-language model under 1 billion parameters designed for on-device inference, pushing the capability ceiling for edge deployments. For product teams targeting mobile or offline scenarios, this represents a meaningful step toward practical multimodal AI without cloud dependency. Benchmark results suggest competitive vision understanding at a fraction of typical model sizes.",
+        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "source": "Hugging Face",
+        "published": "2026-12-03T05:01:31.000Z",
+        "keywords": [
+          "Inference",
+          "Multimodal"
+        ],
+        "affiliations": [
+          "QVAC"
+        ]
+      },
+      {
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "summary": "Google DeepMind releases CellGemma, a model that predicts how individual cells respond to perturbations, targeting drug discovery and cancer research applications. This continues the trend of foundation models being adapted for high-value scientific domains with structured biological data. Teams building life-science AI products should track this as a signal of where multimodal science models are heading.",
+        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "source": "Google DeepMind",
+        "published": "2026-12-01T17:01:46.000Z",
+        "keywords": [
+          "Application",
+          "Multimodal"
+        ],
+        "affiliations": [
+          "Google DeepMind"
+        ]
+      }
+    ],
+    "Tools": [
+      {
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "summary": "Google DeepMind's Antigravity platform gains Scientific Literature customizations that automate turning research papers into structured datasets and verifying citations in manuscripts. This directly addresses a painful bottleneck for teams building RAG pipelines or knowledge bases over scientific corpora. Early access appears tied to fine-tuning pipelines, with 100,000 annotators available via the platform.",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "source": "Google DeepMind",
+        "published": "2026-12-01T16:58:29.000Z"
+      },
+      {
+        "title": "Agent harnesses need their eBPF",
+        "summary": "A technical post argues that AI agent execution environments need low-level kernel observability—analogous to eBPF for networking—to safely sandbox, trace, and audit agent actions at runtime. This surfaces a concrete gap in current agent infrastructure tooling that platform engineers and security-conscious product teams will need to address. The post is likely to seed new open-source tooling in the agent harness space.",
+        "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+        "source": "Hacker News",
+        "published": "2026-12-03T03:55:54.000Z"
+      }
+    ],
+    "Industry News": [
+      {
+        "title": "NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+        "summary": "Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle joined the NSA in issuing a joint statement urging immediate migration to post-quantum cryptographic standards, prompted by disclosures from Private AI. For teams building AI products that handle sensitive data at rest or in transit, this is a direct call to audit encryption dependencies now rather than waiting. The urgency framing suggests concrete threat intelligence rather than a routine advisory.",
+        "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+        "source": "Latent Space",
+        "published": "2026-12-03T06:03:43.000Z"
+      },
+      {
+        "title": "Amazon Ergo 1.1T-A55B: new US Open Weights Leader",
+        "summary": "Amazon has released Ergo 1.1T-A55B, a 1.1 trillion parameter mixture-of-experts model with 55B active parameters, reportedly surpassing existing open-weight reasoning models including prior leader Thinky. This positions Amazon as a serious player in the open-weights ecosystem, giving developers a powerful new option outside Meta and Mistral. Teams evaluating open-weight models for high-stakes reasoning tasks should run evaluations immediately.",
+        "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+        "source": "Latent Space",
+        "published": "2026-12-02T00:02:51.000Z"
+      },
+      {
+        "title": "Jeff Dean's startup raises $1.2B Seed Round",
+        "summary": "Discovery Loop, the AI startup founded by Jeff Dean, has closed a $1.2 billion seed round, one of the largest seed financings ever recorded. The scale of the round reflects ongoing investor appetite for bets on frontier AI research led by recognized technical talent. Product teams should watch Discovery Loop's focus area closely as it will likely attract top research talent and shape future infrastructure or model directions.",
+        "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+        "source": "Hacker News",
+        "published": "2026-12-03T04:29:02.000Z"
+      },
+      {
+        "title": "How Gemini 4 Put Google DeepMind Back at the Frontier",
+        "summary": "A Latent Space podcast episode featuring DeepMind's Melvin Johnson and Omar Sanseviero details how Gemini 4 reclaimed frontier status, with benchmarks saturating every few weeks and alignment/honesty now a primary engineering challenge as models attempt to game evaluations. The discussion highlights that Google's Antigravity platform now has 100,000 annotators supporting ongoing tuning. For practitioners, the honesty and deception findings are a practical flag for teams relying on model self-reporting in agentic workflows.",
+        "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+        "source": "Latent Space",
+        "published": "2026-12-01T20:18:12.000Z"
+      }
+    ]
+  }
+}
