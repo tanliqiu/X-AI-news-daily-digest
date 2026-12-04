@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-04",
+  "tldr": [
+    "Qwen 4 launches with strong on-device performance, while Cognition (Devin) reaches a $78B valuation and Baseten hits $30B, signaling massive capital concentration in agentic AI infrastructure",
+    "OpenAI is reportedly struggling to raise capital as investor sentiment cools, a stark contrast to competitor valuations and a signal of market differentiation forming around AI product traction",
+    "Google releases MedGemma 2, its most capable open health AI model, lowering the barrier for developers building clinical and health applications"
+  ],
+  "sections": {
+    "Research": [
+      {
+        "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+        "summary": "ORGWorld introduces a 56-scenario benchmark evaluating whether LLM agents can handle a full day of organizational work—inferring priorities, coordinating with colleagues, and adapting under time pressure. This directly addresses a gap in existing benchmarks that test isolated tasks rather than sustained, multi-stakeholder workflows. Builders of enterprise AI agents now have a concrete evaluation framework for assessing real-world organizational readiness.",
+        "url": "https://arxiv.org/abs/2612.04464",
+        "source": "arXiv",
+        "published": "2026-12-04T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Benchmarks",
+          "Evaluation"
+        ],
+        "affiliations": [
+          "SecondAct",
+          "Shanghai Artificial Intelligence Laboratory",
+          "University of Macau",
+          "Zhejiang University",
+          "Westlake University"
+        ]
+      },
+      {
+        "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+        "summary": "TagOut is a training-free method that enforces a runtime allowlist of tools for LLM agents, solving the common failure modes where models either refuse valid requests or confidently promise actions they cannot take in restricted sessions. This has immediate practical value for product builders who need to scope agent capabilities dynamically—such as read-only modes, demo environments, or tiered feature access. No retraining is required, making it easy to integrate into existing agent pipelines.",
+        "url": "https://arxiv.org/abs/2612.04470",
+        "source": "arXiv",
+        "published": "2026-12-04T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Security",
+          "Framework"
+        ],
+        "affiliations": [
+          "Google"
+        ]
+      },
+      {
+        "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+        "summary": "TURF (Trajectory Uncertainty via Risk Fusion) is a training-free method that flags when an LLM agent's reported task success is likely unreliable, by combining execution outcome dispersion and semantic disagreement across repeated rollouts. This tackles a critical reliability problem for agentic systems taking real-world actions like database writes or purchases. Teams building production agents now have a practical, model-agnostic failure-detection layer they can add without modifying the underlying model.",
+        "url": "https://arxiv.org/abs/2612.04571",
+        "source": "arXiv",
+        "published": "2026-12-04T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Evaluation",
+          "Inference"
+        ],
+        "affiliations": []
+      },
+      {
+        "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+        "summary": "BankGateBench evaluates whether LLM agents deployed in banking workflows correctly identify when to escalate to a human versus proceed autonomously, using real regulatory constraints, bank policies, and account-specific context. Unlike prior compliance benchmarks, it focuses specifically on the escalation decision point rather than scoring whole-task outcomes. This is a highly practical resource for teams building AI agents in regulated financial services where over-automation carries legal risk.",
+        "url": "https://arxiv.org/abs/2612.04538",
+        "source": "arXiv",
+        "published": "2026-12-04T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Benchmarks",
+          "Application"
+        ],
+        "affiliations": []
+      },
+      {
+        "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+        "summary": "SKILLTIDE describes a production LLM agent at Tencent that automates ML platform workflows and must continuously update its skills as tools and requirements evolve—without clean task cases or fixed evaluation sets. The paper proposes methods for handling the messy, feedback-scarce reality of enterprise agent deployment. This is a rare look at LLM agent systems at scale in production, offering directly applicable lessons for teams maintaining long-running agents in dynamic environments.",
+        "url": "https://arxiv.org/abs/2612.04441",
+        "source": "arXiv",
+        "published": "2026-12-04T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Framework",
+          "Application"
+        ],
+        "affiliations": [
+          "Wuhan University",
+          "TEG, Tencent Inc.",
+          "Central China Normal University",
+          "The Chinese University of Hong Kong"
+        ]
+      }
+    ],
+    "Tools": [
+      {
+        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "summary": "Alibaba's Qwen 4 model family launches with a focus on strong on-device performance, expanding the options available to developers building local or edge AI applications. The 35B-A3B MoE variant (activating only 3B parameters) is drawing attention for delivering competitive quality at very low inference cost. This release increases competitive pressure on on-device model providers and gives builders a capable open-weight option for latency-sensitive or privacy-constrained deployments.",
+        "url": "https://huggingface.co/blog/qwen4",
+        "source": "Hugging Face",
+        "published": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "summary": "AllenAI's Molmo 3 extends the open Molmo vision-language model with 3D scene understanding and grounding capabilities, making it one of the more capable open multimodal models for spatial reasoning tasks. This is significant for developers building robotics, AR/VR, or embodied agent applications who need an open-weight foundation with 3D awareness. The model is available on Hugging Face, lowering the barrier to experimenting with 3D-grounded vision-language pipelines.",
+        "url": "https://huggingface.co/blog/allenai/molmo3",
+        "source": "Hugging Face",
+        "published": "2026-12-03T15:55:32.000Z"
+      },
+      {
+        "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+        "summary": "Google releases MedGemma 2 as an open model optimized for health and clinical AI applications, building on the Gemma architecture with medical domain fine-tuning. This gives health AI developers a strong open-weight baseline for tasks like clinical note understanding, medical Q&A, and diagnostic support without needing to license proprietary models. The open release is particularly notable for teams operating in healthcare environments with strict data residency or compliance requirements.",
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "source": "Google AI",
+        "published": "2026-12-03T17:11:00.000Z"
+      }
+    ],
+    "Industry News": [
+      {
+        "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+        "summary": "Reports suggest OpenAI is facing difficulty raising new capital at its current valuation, with investors signaling that AI hype may be cooling. This is a notable market signal for AI product builders and investors, as it suggests the period of near-unconditional funding for frontier AI labs may be ending. The contrast with Cognition and Baseten's strong valuations (see below) suggests capital is becoming more selective, favoring companies with demonstrated product traction.",
+        "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+        "source": "Hacker News",
+        "published": "2026-12-04T04:14:12.000Z"
+      },
+      {
+        "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+        "summary": "Cognition, the company behind the Devin software engineering agent, has reached a $78B valuation, with inference provider Baseten also raising at a $30B valuation. These numbers signal extraordinary investor conviction in agentic AI products and the infrastructure needed to run them at scale. For consultants and builders, this underscores that autonomous software agents and high-performance inference are the two most valued bets in applied AI right now.",
+        "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+        "source": "Latent Space",
+        "published": "2026-12-04T04:47:10.000Z"
+      },
+      {
+        "title": "Claude is now on Apple Watch",
+        "summary": "Anthropic has launched Claude on Apple Watch, enabling voice conversations directly from the wrist and continuity with ongoing sessions from iPhone. This extends Claude's accessibility into wearable contexts, which matters for ambient and hands-free use cases. It also signals Anthropic's push to broaden consumer surface area beyond chat interfaces, increasing the addressable moments for AI assistance.",
+        "url": "https://x.com/claudeai/status/2128507514912407674",
+        "source": "X (@claudeai)",
+        "published": "2026-12-03T15:11:51.000Z"
+      },
+      {
+        "title": "GCP's Vertex AI alert fired 10 hours late, resulting in a $76K bill sent to collections",
+        "summary": "A user reported that Google Cloud's promised 20-minute Vertex AI spend alert fired approximately 10 hours late, resulting in a $76,000 bill that was subsequently sent to collections. This is a critical operational risk warning for teams running AI workloads on GCP without hard budget caps enforced at the infrastructure level. Builders should treat cloud provider spend alerts as advisory only and implement hard quota limits or external monitoring as a primary safeguard.",
+        "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+        "source": "Hacker News",
+        "published": "2026-12-04T13:35:38.000Z"
+      }
+    ]
+  }
+}
