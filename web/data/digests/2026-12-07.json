@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-07",
+  "tldr": [
+    "Google releases 'commitment tuning' — a method to train reasoning models without annotated rationales, lowering the barrier to building capable reasoning systems",
+    "SWO framework automates the full loop of AI agent workflow debugging and self-improvement, reducing human oversight burden on complex multi-component pipelines",
+    "Anthropic publicly shares its pretraining loss curve, joining OpenAI and Microsoft in an emerging norm of scaling transparency"
+  ],
+  "sections": {
+    "Research": [
+      {
+        "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+        "summary": "SWO introduces an evaluation-driven framework that automatically identifies failure sources across prompts, tools, routing logic, and code in complex agent workflows, then proposes and validates targeted fixes. This reduces the human effort currently required to debug and iterate on production agent systems. Practically, it offers a path toward agents that can improve themselves within bounded, testable constraints.",
+        "url": "https://arxiv.org/abs/2612.06334",
+        "source": "arXiv",
+        "published": "2026-12-07T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Framework",
+          "Evaluation"
+        ],
+        "affiliations": [
+          "Columbia University",
+          "Cresta AI"
+        ]
+      },
+      {
+        "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+        "summary": "This paper introduces a diagnostic framework showing that personalized LLM assistants systematically fail to register preference changes when users communicate them through life events rather than explicit statements. The failure is a property of the interaction system, not just the model, meaning product-level design choices around memory and context management are as important as model capability. Teams building personal assistant products should account for this gap in implicit preference tracking.",
+        "url": "https://arxiv.org/abs/2612.06323",
+        "source": "arXiv",
+        "published": "2026-12-07T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Alignment",
+          "Evaluation"
+        ]
+      },
+      {
+        "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+        "summary": "This paper proposes an adaptive cascade method for LLM-as-judge pipelines that provides statistical error guarantees in online settings without requiring pre-deployment calibration data. It combines native model confidence scores with sequential testing to control false judgment rates in real time. This is directly applicable to teams using LLM judges for automated evaluation, content moderation, or quality gating in production.",
+        "url": "https://arxiv.org/abs/2612.06384",
+        "source": "arXiv",
+        "published": "2026-12-07T05:00:00.000Z",
+        "keywords": [
+          "Evaluation",
+          "Benchmarks",
+          "Inference"
+        ],
+        "affiliations": [
+          "University of Science and Technology of China",
+          "The Hong Kong Polytechnic University",
+          "Nanyang Technological University"
+        ]
+      },
+      {
+        "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+        "summary": "Nomi-Mem proposes a memory architecture for LLM agents inspired by hippocampus-neocortex interactions, combining sparse associative indexing with dense retrieval to surface evidence spread across temporally distant interactions. Existing approaches that decouple memory organization from retrieval miss related evidence at recall time — this method addresses that gap. For developers building long-horizon agents or personal assistants, this offers a more reliable architecture for maintaining coherent context across extended sessions.",
+        "url": "https://arxiv.org/abs/2612.06375",
+        "source": "arXiv",
+        "published": "2026-12-07T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "RAG",
+          "Framework"
+        ],
+        "affiliations": [
+          "The Hong Kong University of Science and Technology",
+          "Shanghai Jiao Tong University",
+          "The Hong Kong University of Science and Technology (Guangzhou)",
+          "ANU Intelligent",
+          "Southern University of Science and Technology"
+        ]
+      },
+      {
+        "title": "How Large Language Models Can Autonomously Perform Decision Analysis",
+        "summary": "Testing seven LLMs from four providers on the Oil Wildcatter influence diagram — a classical decision analysis problem with a known correct answer — the authors find that narrow single-step tasks are reliable once a structured-output ordering bug is fixed (reasoning must precede numeric output), but multi-step integration consistently breaks down. This sets a concrete capability boundary for deploying LLMs in autonomous decision-support roles. Practitioners building agentic decision tools should treat multi-step quantitative integration as an unsolved reliability problem requiring external scaffolding.",
+        "url": "https://arxiv.org/abs/2612.06327",
+        "source": "arXiv",
+        "published": "2026-12-07T05:00:00.000Z",
+        "keywords": [
+          "Reasoning",
+          "Agents",
+          "Benchmarks"
+        ],
+        "affiliations": [
+          "Stanford University"
+        ]
+      }
+    ],
+    "Tools": [
+      {
+        "title": "MFlashKV: Sparse Attention Offload to SSD from MiniMax",
+        "summary": "MiniMax has open-sourced MFlashKV, a library that offloads sparse KV-cache attention to SSD storage, enabling long-context inference on hardware with limited HBM. This directly reduces the GPU memory bottleneck for deploying large models with extended context windows. Teams running inference at scale or on cost-constrained hardware will find this practically relevant for reducing serving costs.",
+        "url": "https://github.com/MiniMax-AI/MFlashKV",
+        "source": "Hacker News",
+        "published": "2026-12-07T09:07:25.000Z"
+      },
+      {
+        "title": "Harness Adapters for All, Now!",
+        "summary": "Hugging Face has released universal harness adapters for the LM Evaluation Harness, making it straightforward to plug arbitrary model backends into the standard evaluation pipeline. This lowers the friction of running standardized benchmarks across custom or fine-tuned models hosted on HF or elsewhere. Developers maintaining model evaluation workflows will benefit from reduced boilerplate and better comparability across experiments.",
+        "url": "https://huggingface.co/blog/harness-adapters-for-all",
+        "source": "Hugging Face",
+        "published": "2026-12-07T00:00:00.000Z"
+      },
+      {
+        "title": "Ash: A Compact Physical AI Model Built for the Edge",
+        "summary": "Multiverse Computing's CAI team has released Ash, a compact robotics foundation model designed to run on edge hardware, targeting physical AI applications without cloud dependency. The model is positioned as a practical option for deploying embodied AI in constrained environments such as industrial or field robotics. This signals growing momentum in edge-deployable robot models as an alternative to cloud-tethered physical AI stacks.",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "source": "Hugging Face",
+        "published": "2026-12-04T15:30:06.000Z"
+      }
+    ],
+    "Industry News": [
+      {
+        "title": "Commitment Tuning: Training Reasoning Models Without Annotated Rationales",
+        "summary": "Google Research has published a technique called commitment tuning that trains reasoning-capable models using only final-answer supervision, bypassing the need for expensive step-by-step rationale annotations. This substantially reduces the data curation burden for building reasoning models, making the approach more accessible to teams without large annotation budgets. The method has broad applicability across domains where ground-truth answers are available but reasoning traces are not.",
+        "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "source": "Google AI",
+        "published": "2026-12-04T16:05:12.000Z"
+      },
+      {
+        "title": "[AINews] Anthropic Joins OpenAI and MAI to Show Its Pretraining Curve",
+        "summary": "Anthropic has publicly disclosed its pretraining loss curve, joining OpenAI and Microsoft in a small but growing trend of frontier labs sharing scaling transparency data. This provides practitioners and researchers with rare empirical anchors for understanding where Anthropic's models sit on the scaling curve. The move may also signal a strategic shift toward openness as a trust-building mechanism amid increasing regulatory scrutiny.",
+        "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+        "source": "Latent Space",
+        "published": "2026-12-05T02:53:58.000Z"
+      },
+      {
+        "title": "NeurIPS 2026 Preview: alphaXiv's Top 100 Papers of 2026",
+        "summary": "The Latent Space podcast previews NeurIPS 2026 with the alphaXiv team, highlighting dominant themes of the year: reinforcement learning for reasoning, a resurgence in pretraining research, agents writing optimized GPU kernels, and significant architectural departures from prior generations. This is a useful high-bandwidth orientation to the research landscape heading into the conference. Applied practitioners can use it to quickly identify which research threads are likely to influence tooling and model capabilities in early 2027.",
+        "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+        "source": "Latent Space",
+        "published": "2026-12-06T05:37:01.000Z"
+      },
+      {
+        "title": "The Case for AI Systems Engineering",
+        "summary": "The Latent Space podcast makes the case that AI product development requires a distinct systems engineering discipline — one that treats models, evals, data pipelines, and deployment infrastructure as coupled components of a reliability problem rather than independent concerns. This framing is practically useful for teams scaling beyond prototype stage and struggling with organizational and architectural complexity. The episode positions AI systems engineering as a maturing professional practice rather than an ad hoc craft.",
+        "url": "https://latent.space/p/aisys/",
+        "source": "Latent Space",
+        "published": "2026-12-06T21:52:58.000Z"
+      }
+    ]
+  },
+  "edition": "weekend",
+  "dateRange": "Dec 4–7"
+}
