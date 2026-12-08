@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-08",
+  "tldr": [
+    "Anthropic makes first payment in a record £1.1B copyright settlement with Bloomsbury over Harry Potter training data",
+    "Google DeepMind releases Nano Banana 3, a new image generation model with precise creative control",
+    "Simple LLM rewriting beats complex agentic skill optimizers for coding agents, suggesting practitioners should favor simpler pipelines"
+  ],
+  "sections": {
+    "Research": [
+      {
+        "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+        "summary": "This PwC study compares three agentic skill optimizers against simple one-shot rewriters for coding agents and finds that single-pass rewriting matches or outperforms complex agentic search over edits. The result challenges the assumption that iterative agentic optimization of agent instructions adds meaningful value over simpler approaches. For teams building coding agents, this suggests investing in prompt quality rather than elaborate optimization loops.",
+        "url": "https://arxiv.org/abs/2612.08318",
+        "source": "arXiv",
+        "published": "2026-12-08T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Reasoning"
+        ],
+        "affiliations": [
+          "PricewaterhouseCoopers U.S."
+        ]
+      },
+      {
+        "title": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
+        "summary": "IBM Research proposes Programmatic Inference (ProgInf), where an LLM compiles a natural-language request into an executable, self-verifying program rather than generating a single answer. This approach enables requirement-level verification, failure localization, and targeted repair — making LLM outputs more auditable and debuggable. For AI product builders, this is a practical reliability pattern worth adopting in structured output or multi-constraint tasks.",
+        "url": "https://arxiv.org/abs/2612.08326",
+        "source": "arXiv",
+        "published": "2026-12-08T05:00:00.000Z",
+        "keywords": [
+          "Inference",
+          "Framework",
+          "Reasoning"
+        ],
+        "affiliations": [
+          "IBM Research AI"
+        ]
+      },
+      {
+        "title": "prompt2adapter: From a Task Description to a System 1.5 Adapter",
+        "summary": "IBM Research and Google present prompt2adapter, a system that generates a LoRA adapter from a task description and a few labeled examples, enabling fast inference without a second model or lengthy chain-of-thought. The 'System 1.5' framing — faster than System 2 reasoning but more specialized than a general model — offers a practical efficiency trade-off for routing and classification tasks in deployed LLM applications. This reduces serving costs and latency for narrow, repetitive subtasks.",
+        "url": "https://arxiv.org/abs/2612.08325",
+        "source": "arXiv",
+        "published": "2026-12-08T05:00:00.000Z",
+        "keywords": [
+          "Inference",
+          "Training",
+          "Framework"
+        ],
+        "affiliations": [
+          "IBM Research",
+          "Google"
+        ]
+      },
+      {
+        "title": "Measuring Systems Frailty in LLM-Based Clinical Tools: A Label-Free Framework for Detecting Interpretive Instability",
+        "summary": "Researchers from UPenn and UMaryland introduce a label-free auditing framework that quantifies how often an LLM produces different categorical outputs when repeatedly applied to the same clinical text with the same prompt. Applied to ARDS radiographic factor extraction, the framework reveals significant interpretive instability — a critical safety concern for any high-stakes LLM deployment. The label-free design makes this approach practical for teams without ground-truth annotations.",
+        "url": "https://arxiv.org/abs/2612.08335",
+        "source": "arXiv",
+        "published": "2026-12-08T05:00:00.000Z",
+        "keywords": [
+          "Evaluation",
+          "Application",
+          "Benchmarks"
+        ],
+        "affiliations": [
+          "University of Pennsylvania Health System",
+          "University of Maryland"
+        ]
+      },
+      {
+        "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+        "summary": "This paper provides the first formal consistency guarantees for VLM-based judges that evaluate text-to-image alignment, and explains why aspect-level decomposition empirically outperforms holistic scoring. For teams building image generation pipelines or evaluation harnesses, this theoretical grounding validates the practice of decomposing prompts into sub-aspects before scoring. It also offers a principled basis for designing more reliable automated eval systems.",
+        "url": "https://arxiv.org/abs/2612.07999",
+        "source": "arXiv",
+        "published": "2026-12-08T05:00:00.000Z",
+        "keywords": [
+          "Evaluation",
+          "Multimodal",
+          "Benchmarks"
+        ],
+        "affiliations": [
+          "European University of Tirana"
+        ]
+      }
+    ],
+    "Tools": [
+      {
+        "title": "Jeveration: A Frozen Vision-Language Model Generating 512px Images as a Single Decision",
+        "summary": "Jeveration demonstrates that a frozen VLM can generate a 512px image in a single forward pass decision rather than through iterative diffusion or autoregressive token generation. This approach dramatically reduces inference complexity and latency for image generation, with potential implications for on-device or real-time generation use cases. The project is gaining significant HN traction (135 points) suggesting strong practitioner interest.",
+        "url": "https://carol-lyh.github.io/Jeveration/",
+        "source": "Hacker News",
+        "published": "2026-12-08T07:54:20.000Z"
+      },
+      {
+        "title": "Local LLM Development Is Here?",
+        "summary": "A practitioner blog post generating substantial HN discussion (87 points, 136 comments) examines the current state of local LLM development tooling and whether it has matured enough for serious use. The high comment count suggests active debate on workflow viability, model quality, and hardware requirements for running LLMs locally. Useful signal for consultants advising clients on on-premise or air-gapped AI deployments.",
+        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+        "source": "Hacker News",
+        "published": "2026-12-08T11:43:29.000Z"
+      },
+      {
+        "title": "9 Patterns for More Reliable AI-Assisted Development with Coding Agents",
+        "summary": "DeepSense AI documents engineering patterns for coding agents, including the finding that agents asked to log their own problems while working typically record nothing — revealing a fundamental reliability gap in self-monitoring. The post offers concrete harness-engineering patterns practitioners can apply immediately to improve coding agent reliability. High relevance for teams integrating coding agents into CI/CD or development workflows.",
+        "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+        "source": "Hacker News",
+        "published": "2026-12-08T07:52:09.000Z"
+      }
+    ],
+    "Industry News": [
+      {
+        "title": "Anthropic Makes First Payment in Record £1.1B Copyright Settlement",
+        "summary": "Anthropic has begun paying out what appears to be a landmark £1.1 billion settlement with Bloomsbury, reportedly related to the use of Harry Potter and other copyrighted works in training data. This is one of the largest IP settlements in AI history and signals that training data copyright liability is now a concrete financial risk — not just a theoretical one. AI product builders and companies assembling training corpora should treat this as a major precedent.",
+        "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+        "source": "Hacker News",
+        "published": "2026-12-08T15:34:23.000Z"
+      },
+      {
+        "title": "Google DeepMind Releases Nano Banana 3 for Precise Creative Image Control",
+        "summary": "Google DeepMind has launched Nano Banana 3, a new image generation model emphasizing precise, controllable creative output. The release is generating significant attention (122 HN points) and positions Google's image generation capabilities as a direct competitor for creative and commercial applications. Practitioners building image-generation products should evaluate it against existing options for fine-grained prompt adherence.",
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "source": "Google DeepMind",
+        "published": "2026-12-08T14:20:38.000Z"
+      },
+      {
+        "title": "The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+        "summary": "Apify's CEO discusses the emerging model of agentic commerce, where AI agents autonomously purchase API calls and data services to complete tasks — raising new questions about budget management, trust, and agent autonomy. This episode is directly relevant to anyone building autonomous agent systems that interact with external services or marketplaces. It frames a near-term product design challenge: how much spending authority should an agent have, and how should it be governed?",
+        "url": "https://latent.space/p/apify/",
+        "source": "Latent Space",
+        "published": "2026-12-08T16:00:00.000Z"
+      },
+      {
+        "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+        "summary": "This Latent Space piece covers a new wave of AI tools that reconstruct historical internet states to create training data for forecasting agents, enabling post-training on temporally grounded prediction tasks. The technique addresses a key limitation of LLMs — their inability to reason about counterfactual or time-locked information — with direct applications in financial, scientific, and planning domains. Relevant for teams building forecasting or decision-support AI products.",
+        "url": "https://latent.space/p/time-travel/",
+        "source": "Latent Space",
+        "published": "2026-12-08T15:00:00.000Z"
+      }
+    ]
+  }
+}
