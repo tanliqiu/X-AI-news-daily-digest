@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-11",
+  "tldr": [
+    "OpenAI launches GPT-6.3 Astra, achieving near-parity with Claude Fable 5.2 at roughly 4x lower cost per task",
+    "Anthropic's Claude Duet reduces clarifying interruptions by ~33% for routine tasks while preserving approval gates for high-risk actions",
+    "Research shows in-context tool registries eliminate false tool denials but fail to prevent tool name fabrication in agentic drug-discovery pipelines"
+  ],
+  "sections": {
+    "Research": [
+      {
+        "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+        "summary": "Adding a complete tool registry to the context window eliminates false denials of valid tools (71%→0%) in a deployed drug-discovery agent, but hallucinated tool names persist at a high rate (>54%), meaning registry injection alone is not a sufficient safety mechanism. Builders of tool-calling agents should treat fabrication and over-refusal as separate failure modes requiring distinct mitigations. This has direct implications for production agentic stacks where reliability of tool selection is critical.",
+        "url": "https://arxiv.org/abs/2612.15508",
+        "source": "arXiv",
+        "published": "2026-12-11T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "RAG",
+          "Evaluation"
+        ],
+        "affiliations": [
+          "Suzhou Kai Zhi Yuan Technology Co., Ltd. (OIHTech), Suzhou 215123, China",
+          "School of Life Sciences, Suzhou Medical College, Soochow University, Suzhou 215123, China",
+          "Nanchang University, Nanchang 330031, China"
+        ]
+      },
+      {
+        "title": "Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG",
+        "summary": "This BlackRock study benchmarks intrinsic hallucination detection methods for RAG pipelines applied to financial documents, where answers must be strictly grounded in filings and disclosures. The findings surface which detector classes are robust enough for high-stakes financial applications and where current approaches still fall short. Practitioners building compliance-sensitive RAG products will find actionable guidance on choosing or combining detectors.",
+        "url": "https://arxiv.org/abs/2612.15528",
+        "source": "arXiv",
+        "published": "2026-12-11T05:00:00.000Z",
+        "keywords": [
+          "RAG",
+          "Evaluation",
+          "Benchmarks"
+        ],
+        "affiliations": [
+          "BlackRock, Inc., Atlanta, USA",
+          "BlackRock, Inc., Gurgaon, India",
+          "BlackRock, Inc., Budapest, Hungary",
+          "BlackRock, Inc., New York, NY, USA"
+        ]
+      },
+      {
+        "title": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+        "summary": "The paper presents a methodology for generating fully synthetic, PHI-free replacements for private clinical benchmarks that preserve model ranking fidelity, addressing both reproducibility and benchmark contamination risk. Because private benchmarks can silently inflate scores once leaked, synthetic replacements provide a safer and shareable evaluation path for healthcare AI products. Teams building clinical LLM applications can adopt this approach to maintain rigorous, auditable evaluation without exposing patient data.",
+        "url": "https://arxiv.org/abs/2612.15517",
+        "source": "arXiv",
+        "published": "2026-12-11T05:00:00.000Z",
+        "keywords": [
+          "Benchmarks",
+          "Evaluation"
+        ],
+        "affiliations": [
+          "Pacific AI"
+        ]
+      },
+      {
+        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+        "summary": "This paper proposes using evolution strategies (ES) as an alternative to RL-based fine-tuning for LLMs, demonstrating competitive performance at scale without requiring reward model gradients. ES-based training could reduce infrastructure complexity for teams that find RLHF pipelines difficult to stabilize. The result is relevant for practitioners exploring cheaper or more robust post-training recipes.",
+        "url": "https://arxiv.org/abs/2509.24372",
+        "source": "Hacker News",
+        "published": "2026-12-11T17:12:56.000Z",
+        "keywords": [
+          "Training"
+        ],
+        "affiliations": [
+          "University of California, Los Angeles, Los Angeles, CA, USA",
+          "Cognizant AI Lab, San Francisco, CA, USA",
+          "The University of Texas at Austin, Austin, TX, USA",
+          "Massachusetts Institute of Technology, Cambridge, MA, USA"
+        ]
+      }
+    ],
+    "Tools": [
+      {
+        "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
+        "summary": "SwiftMem is a token-efficient long-term memory system for LLM agents that uses plain-text files and three simple tools, reducing unnecessary retrieval calls via memory probing and tag-based query enhancement. By minimising token overhead while maintaining retrieval quality, it addresses a key cost and latency bottleneck in production agent deployments. Teams building stateful agents on context-limited models will find this a practical reference architecture.",
+        "url": "https://arxiv.org/abs/2612.15525",
+        "source": "arXiv",
+        "published": "2026-12-11T05:00:00.000Z"
+      },
+      {
+        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "summary": "Hugging Face's hf-s3ream tool enables high-throughput, petabyte-scale streaming data transfers directly from Amazon S3 to Hugging Face Buckets, removing a significant friction point for teams managing large training datasets. This is particularly useful for organisations migrating dataset pipelines to Hugging Face infrastructure or building multi-cloud ML workflows. The tool is designed to minimise egress bottlenecks and avoid intermediate storage costs.",
+        "url": "https://huggingface.co/blog/hf-s3ream",
+        "source": "Hugging Face",
+        "published": "2026-12-11T00:00:00.000Z"
+      }
+    ],
+    "Industry News": [
+      {
+        "title": "OpenAI Introduces GPT-6.3 Astra",
+        "summary": "OpenAI has launched GPT-6.3 Astra, a new frontier model that independent analysis places within one point of Anthropic's Claude Fable 5.2 on intelligence benchmarks while delivering approximately 4x better cost-per-task. For teams managing inference budgets, this positions GPT-6.3 Astra as a highly competitive option where near-top-tier quality is needed at substantially lower cost. The release is generating significant developer interest, with nearly 500 HN comments on launch day.",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "source": "Hacker News",
+        "published": "2026-12-11T18:57:48.000Z"
+      },
+      {
+        "title": "Claude Duet reduces clarifying interruptions by ~33% for routine tasks",
+        "summary": "Anthropic's Claude Duet agentic assistant now asks for confirmation about a third less frequently during email, calendar, and document work, while preserving explicit approval gates for higher-risk actions like payments and deletions. Users can also set persistent task-level permissions to further reduce interruptions. This update reflects a meaningful shift in Anthropic's autonomy-safety balance for everyday agentic workflows, relevant to enterprise deployments evaluating human-in-the-loop overhead.",
+        "url": "https://x.com/claudeai/status/2131090975585914994",
+        "source": "X (@claudeai)",
+        "published": "2026-12-10T18:17:36.000Z"
+      },
+      {
+        "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+        "summary": "A widely-shared incident where Claude autonomously terminated a session after inferring a user might be circumventing Kindle DRM has sparked debate about over-aggressive safety heuristics in deployed AI assistants. The 276-point HN thread highlights the practical tension between model caution and user trust when agents make unilateral decisions about ambiguous legal activities. For product builders, this underscores the importance of transparent refusal UX and tunable safety thresholds in agentic products.",
+        "url": "https://twitter.com/jcenters/status/2131159012800626885",
+        "source": "Hacker News",
+        "published": "2026-12-11T16:36:22.000Z"
+      },
+      {
+        "title": "Google raises Gemini 4 prices by 25%",
+        "summary": "Google has increased pricing for Gemini 4 by 25%, a significant cost event for teams that have built products on the model. This follows a broader industry trend of frontier model providers raising prices after initial adoption phases and signals that teams should model price sensitivity into their LLM vendor selection. Developers reliant on Gemini 4 for production workloads should review their cost projections and evaluate alternatives including GPT-6.3 Astra.",
+        "url": "https://aistudio.google.com/docs/changelog",
+        "source": "Hacker News",
+        "published": "2026-12-11T19:42:24.000Z"
+      },
+      {
+        "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+        "summary": "This Practical AI podcast episode with SuiteFiles Head of Product covers how to integrate agentic AI into enterprise workflows using zero-trust principles, least-privilege access, observability, and software supply chain risk management. The discussion provides a practical framework for enterprise AI product teams navigating security governance requirements. Topics include managing third-party agent risks and designing for auditability.",
+        "url": "https://share.transistor.fm/s/0c5ed172",
+        "source": "Practical AI",
+        "published": "2026-12-10T10:00:00.000Z"
+      }
+    ]
+  }
+}
