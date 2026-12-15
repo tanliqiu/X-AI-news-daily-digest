@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-15",
+  "tldr": [
+    "OpenAI launches 'Skydive', a major new product announcement generating nearly 1,000 HN points and significant community discussion",
+    "Google announces Gemini Agent, a new agentic AI product, drawing substantial developer interest",
+    "MetaTool Task2 benchmark found to be fatally flawed: the correct tool is always listed first, invalidating position-bias measurements for small models"
+  ],
+  "sections": {
+    "Research": [
+      {
+        "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+        "summary": "This paper reveals a critical flaw in the widely-used MetaTool Task2 benchmark: the correct tool is always the first of ten candidates in every released row, meaning the benchmark cannot distinguish genuine tool selection ability from position bias. Small models systematically fail to pick the first item, inflating apparent capability gaps that may be artifacts of benchmark design rather than real skill differences. Teams evaluating agents for tool-selection tasks should audit their benchmarks for similar positional leakage before trusting reported rankings.",
+        "url": "https://arxiv.org/abs/2612.17348",
+        "source": "arXiv",
+        "published": "2026-12-14T05:00:00.000Z",
+        "keywords": [
+          "Benchmarks",
+          "Agents",
+          "Evaluation"
+        ],
+        "affiliations": [
+          "Redrob"
+        ]
+      },
+      {
+        "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+        "summary": "Evaluating four 7–9B instruction-tuned models across four NLG tasks and multiple quantization levels, this study finds that aggregate metrics like perplexity mask significant differential degradation across specific linguistic capabilities. Some tasks (e.g., dialogue, simplification) remain robust at lower precision while others degrade sharply, with meaningful variation across model families. Practitioners deploying quantized models should run task-specific evaluations rather than relying on perplexity or single-benchmark accuracy as proxies.",
+        "url": "https://arxiv.org/abs/2612.17349",
+        "source": "arXiv",
+        "published": "2026-12-14T05:00:00.000Z",
+        "keywords": [
+          "Inference",
+          "Evaluation",
+          "Benchmarks"
+        ],
+        "affiliations": []
+      },
+      {
+        "title": "Millrace: Efficient Pipelined Training for Speculative Decoding",
+        "summary": "Millrace addresses a key bottleneck in training draft models for speculative decoding: storing intermediate features from a 92B model for 250B tokens would require 7.68 PB of storage, yet on-the-fly generation stalls training pipelines. The paper introduces a pipelined approach that overlaps feature preparation with training to eliminate idle time, making speculative decoding draft training practical at scale. This is directly relevant for teams building low-latency LLM inference stacks on large models.",
+        "url": "https://arxiv.org/abs/2612.17468",
+        "source": "arXiv",
+        "published": "2026-12-14T05:00:00.000Z",
+        "keywords": [
+          "Inference",
+          "Training"
+        ],
+        "affiliations": [
+          "Nanjing University, Nanjing, China",
+          "Huawei Technologies Company Ltd., Nanjing, China",
+          "Huawei Technologies Company Ltd., China"
+        ]
+      },
+      {
+        "title": "Selective Tool-Context Calibration for MCP Agents",
+        "summary": "This paper tackles a practical problem in Model Context Protocol deployments: small open-weight LLMs struggle when exposed to large tool pools, and full-pool prompting is expensive. The proposed training-free calibration gate selectively filters which tools and descriptions are exposed per query, improving accuracy only when statistically supported evidence justifies changing the default. This is immediately actionable for developers building MCP-based agent systems with constrained or open-weight models.",
+        "url": "https://arxiv.org/abs/2612.17474",
+        "source": "arXiv",
+        "published": "2026-12-14T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Inference",
+          "Evaluation"
+        ],
+        "affiliations": []
+      }
+    ],
+    "Tools": [
+      {
+        "title": "Show HN: Grad – open-source post-training stack for developers",
+        "summary": "Grad is an open-source post-training framework aimed at developers who want to fine-tune, align, or otherwise customize LLMs without building the infrastructure from scratch. With 147 HN points and active discussion, it appears to be filling a gap for teams that want more control than managed fine-tuning APIs offer. Worth evaluating as an alternative to proprietary post-training pipelines for custom model development.",
+        "url": "https://github.com/gradiated/grad",
+        "source": "Hacker News",
+        "published": "2026-12-14T17:25:06.000Z"
+      },
+      {
+        "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+        "summary": "IBM Research introduces programmatic inference, a technique that compiles LLM requests into executable, self-verifying programs rather than relying solely on model outputs. This approach aims to improve reliability and auditability of inference results by grounding outputs in verifiable program execution. For AI product builders, this represents a practical path toward more trustworthy LLM pipelines in high-stakes or regulated domains.",
+        "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+        "source": "Hugging Face",
+        "published": "2026-12-14T21:49:44.000Z"
+      },
+      {
+        "title": "FitKV: Fitting the KV Cache Budget to Each Input for Long Context Inference",
+        "summary": "FitKV proposes a training-free method that sets per-input KV cache budgets dynamically by measuring how strongly the model's final prompt queries agree on where to attend, rather than applying a fixed eviction budget to all inputs. This can reduce memory consumption in long-context inference without sacrificing accuracy on inputs that genuinely need more cache. Practical for teams running long-context workloads where memory is a bottleneck and retraining is not an option.",
+        "url": "https://arxiv.org/abs/2612.17470",
+        "source": "arXiv",
+        "published": "2026-12-14T05:00:00.000Z"
+      }
+    ],
+    "Industry News": [
+      {
+        "title": "Skydive",
+        "summary": "OpenAI announced 'Skydive', a new product or capability that generated nearly 1,000 upvotes and over 900 comments on Hacker News, suggesting it is a significant launch. Based on community reaction, this appears to be a major product unveiling, though full details require visiting the OpenAI announcement page. AI product builders should check the announcement directly for integration and API implications.",
+        "url": "https://openai.com/index/meet-skydive/",
+        "source": "Hacker News",
+        "published": "2026-12-14T19:02:44.000Z"
+      },
+      {
+        "title": "Gemini Agent",
+        "summary": "Google launched Gemini Agent, a new agentic AI product that attracted 378 HN points and 201 comments, indicating strong developer interest. The product appears to be Google's direct move into the autonomous AI agent space, competing with OpenAI's agent offerings. Developers building agent-based products should evaluate Gemini Agent's capabilities and API access as a potential backbone or competitive alternative.",
+        "url": "https://gemini.google/overview/agent/",
+        "source": "Hacker News",
+        "published": "2026-12-14T17:12:31.000Z"
+      },
+      {
+        "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+        "summary": "OpenAI released GPT-6.3 Astra, reportedly 3x cheaper per task than its predecessor with native audio/video capabilities, strong 3D rendering, and a persistent memory mode. This represents a significant cost and capability upgrade that could shift the economics of building multimodal AI applications. Product teams should re-evaluate build-vs-buy decisions and pricing models given the reported cost reduction.",
+        "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+        "source": "Latent Space",
+        "published": "2026-12-12T04:30:34.000Z"
+      },
+      {
+        "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+        "summary": "The TRACE Act introduces regulatory tracking of open-weights model downloads, with differentiated obligations for uploaders versus downloaders. This is an early signal of increasing regulatory scrutiny on open-weight model distribution, with direct implications for companies hosting or consuming open-weight models. Teams relying on open-weight models in production should monitor compliance requirements as this legislation develops.",
+        "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+        "source": "Latent Space",
+        "published": "2026-12-12T01:57:00.000Z"
+      },
+      {
+        "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+        "summary": "Anthropic published Lean formal proofs for mathematical claims but deliberately obfuscated them, sparking discussion about how AI-generated formal proofs should be shared and verified by the research community. This raises important questions about reproducibility, trust, and the role of AI in mathematical research workflows. For teams building AI-assisted reasoning or formal verification tools, this highlights emerging norms and tensions around AI-generated mathematical artifacts.",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+        "source": "Hacker News",
+        "published": "2026-12-14T20:58:22.000Z"
+      }
+    ]
+  }
+}
