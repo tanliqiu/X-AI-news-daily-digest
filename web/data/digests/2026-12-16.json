@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-16",
+  "tldr": [
+    "Google DeepMind launched Gemini Decision 2, a frontier decision-making model, alongside Gemini 4 for scientific research acceleration and Lyria 4 for AI music co-production",
+    "OpenAI's Skydive delivers 10x-26x faster realtime computer use by leveraging video/audio-understanding models, with Sam Altman calling it a 'superhero' experience",
+    "Anthropic disrupted a Claude-based deceptive recruitment operation tied to Russia's war effort, highlighting real-world misuse risks for AI platform operators"
+  ],
+  "sections": {
+    "Research": [
+      {
+        "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+        "summary": "This paper challenges the interpretation that lower math accuracy on culturally-adapted benchmarks reflects cultural bias, arguing instead that numerical value changes introduced during adaptation are the primary driver of performance drops. For AI product builders, this finding suggests that benchmark localization studies must carefully control for confounds like numerical difficulty before drawing conclusions about model fairness. It has direct implications for teams evaluating LLMs for deployment in non-Western markets.",
+        "url": "https://arxiv.org/abs/2612.19048",
+        "source": "arXiv",
+        "published": "2026-12-15T05:00:00.000Z",
+        "keywords": [
+          "Benchmarks",
+          "Evaluation",
+          "Reasoning"
+        ],
+        "affiliations": [
+          "Indian Institute of Technology Bombay"
+        ]
+      },
+      {
+        "title": "The Last Mile of Model Safety: Targeted Model Repair",
+        "summary": "This paper introduces 'targeted model repair,' a methodology for making precise, offline behavioral corrections to a deployed model checkpoint without regressing on previously approved behaviors. For practitioners shipping foundation model-based products, this addresses a critical gap: fixing one safety or capability failure without triggering costly re-evaluation of the entire model. The work formalizes a specification-driven update/test loop suitable for enterprise compliance workflows.",
+        "url": "https://arxiv.org/abs/2612.19057",
+        "source": "arXiv",
+        "published": "2026-12-15T05:00:00.000Z",
+        "keywords": [
+          "Alignment",
+          "Security"
+        ],
+        "affiliations": [
+          "Lexsi Labs"
+        ]
+      },
+      {
+        "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+        "summary": "CloudGym is a new benchmark evaluating AI agents on cloud infrastructure management tasks in shared, multi-participant environments where other actors can invalidate plans or block operations. Current evaluations focus on isolated execution, so this fills a major gap for teams building autonomous DevOps or cloud management agents. Results reveal coordination in shared environments is a significant unsolved challenge for state-of-the-art agents.",
+        "url": "https://arxiv.org/abs/2612.19067",
+        "source": "arXiv",
+        "published": "2026-12-15T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Benchmarks",
+          "Evaluation"
+        ],
+        "affiliations": [
+          "Microsoft",
+          "University of Illinois Urbana-Champaign"
+        ]
+      },
+      {
+        "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+        "summary": "This paper from Amazon quantifies how sampling strategies, annotation discrepancies, and LLM judge performance compound into unreliable prevalence estimates when monitoring rare events on large platforms. For teams using LLM-as-judge pipelines for trust and safety or quality monitoring, the findings provide concrete guidance on where uncertainty concentrates and how to design more reliable review workflows. Practical mitigations are proposed for the common flagged/unflagged sampling workflow.",
+        "url": "https://arxiv.org/abs/2612.19275",
+        "source": "arXiv",
+        "published": "2026-12-15T05:00:00.000Z",
+        "keywords": [
+          "Evaluation",
+          "Benchmarks"
+        ],
+        "affiliations": [
+          "Amazon"
+        ]
+      },
+      {
+        "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+        "summary": "RAI is a parameter-free architecture that enables agents to self-improve by extracting causal failure chains from production errors, abstracting them into reusable heuristics, and integrating them into future decision-making without retraining. For teams operating multi-step agents in production, this offers a practical path to continuous improvement from real failure data rather than discarding error logs. The approach is model-agnostic and applicable to any agentic framework.",
+        "url": "https://arxiv.org/abs/2612.19200",
+        "source": "arXiv",
+        "published": "2026-12-15T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Framework"
+        ],
+        "affiliations": [
+          "Boston University",
+          "University of Texas at Austin"
+        ]
+      }
+    ],
+    "Tools": [
+      {
+        "title": "OpenPilot 1.0",
+        "summary": "Comma.ai has released OpenPilot 1.0, a major milestone for the open-source driver assistance platform. This signals production-readiness for a fully open-source, neural-network-driven ADAS stack that runs on consumer hardware, relevant to developers building automotive AI or studying real-world embodied AI deployments. The 1.0 designation suggests stabilized APIs and improved reliability for integration into research and commercial vehicle projects.",
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "source": "Hacker News",
+        "published": "2026-12-15T19:14:36.000Z"
+      },
+      {
+        "title": "Claude Home Screen Widgets (iOS & Android Beta)",
+        "summary": "Anthropic launched a beta feature allowing users to create custom home screen widgets via natural language prompts to Claude, with widgets able to pull live data from connected apps. For developers building Claude integrations, this expands the surface area of Claude-powered interfaces beyond chat into persistent, glanceable UI — a new interaction paradigm worth watching. The interactive Android widgets (scrollable, typeable) hint at richer ambient AI UI patterns ahead.",
+        "url": "https://x.com/claudeai/status/2132534213522149429",
+        "source": "X (@claudeai)",
+        "published": "2026-12-14T17:52:31.000Z"
+      },
+      {
+        "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "summary": "NVIDIA's Kumo-Labs has released a tabular language prediction model that enables in-context learning on structured/tabular data with LLMs, without requiring task-specific fine-tuning. This is practically significant for the large segment of enterprise AI use cases built around structured data, potentially reducing the need for custom tabular ML pipelines. The model is available on Hugging Face for direct integration.",
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "source": "Hugging Face",
+        "published": "2026-12-15T18:00:53.000Z"
+      }
+    ],
+    "Industry News": [
+      {
+        "title": "Gemini Decision 2: A frontier decision model",
+        "summary": "Google DeepMind launched Gemini Decision 2, positioning it as a frontier model specifically optimized for decision-making tasks rather than general-purpose generation. For AI product teams, this signals a maturing segmentation in the model market where specialized decision/planning models may outperform general LLMs for agentic and optimization use cases. The release coincides with announcements of Gemini 4 for scientific research and Lyria 4 for music co-production, indicating a broad Google AI platform push.",
+        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+        "source": "Google DeepMind",
+        "published": "2026-12-15T09:55:26.000Z"
+      },
+      {
+        "title": "[AINews] OpenAI's Skydive makes for 10x-26x faster Realtime Computer Use",
+        "summary": "OpenAI's Skydive achieves 10x-26x speed improvements in realtime computer use by leveraging models that natively understand video and audio streams, enabling concurrent human-AI interaction on the same machine. This is a step-change for AI-assisted workflows and autonomous agent products where latency has been a core barrier to adoption. The capability gap versus screenshot-based approaches suggests teams building computer-use agents should prioritize multimodal streaming model integrations.",
+        "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+        "source": "Latent Space",
+        "published": "2026-12-15T07:03:53.000Z"
+      },
+      {
+        "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+        "summary": "Anthropic disclosed that it identified and disrupted a coordinated operation using Claude to generate deceptive recruitment materials in support of Russia's war effort. For enterprise AI buyers and platform builders, this case study illustrates both the real adversarial misuse risks of frontier models and Anthropic's capability to detect and respond to them at scale. It underscores the importance of usage monitoring and abuse detection in any AI deployment.",
+        "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+        "source": "Hacker News",
+        "published": "2026-12-15T17:29:55.000Z"
+      },
+      {
+        "title": "How Harbor Became the Standard for AI Agent Evals",
+        "summary": "This Latent Space episode profiles how the team behind Terminal-Bench built Harbor into the emerging de facto standard for AI agent evaluations, drawing standing-room crowds and NeurIPS attention. For teams building or procuring agentic systems, understanding the Harbor eval framework is increasingly important for benchmarking and communicating agent capability. The episode covers methodology, adoption drivers, and where agent evals are headed.",
+        "url": "https://latent.space/p/harbor/",
+        "source": "Latent Space",
+        "published": "2026-12-15T21:51:03.000Z"
+      },
+      {
+        "title": "AI was cheap until we couldn't work without it",
+        "summary": "This piece examines the dynamic where AI tools are initially subsidized to drive adoption, but once workflows become dependent on them, pricing power shifts dramatically to providers. For AI consultants and product teams, this is a critical strategic consideration when building core workflows around third-party AI APIs — vendor lock-in and pricing risk deserve more weight in build vs. buy decisions. The article is driving significant discussion on Hacker News about sustainable AI cost modeling.",
+        "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+        "source": "Hacker News",
+        "published": "2026-12-15T21:57:34.000Z"
+      }
+    ]
+  }
+}
