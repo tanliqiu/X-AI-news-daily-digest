@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-17",
+  "tldr": [
+    "Google DeepMind launches Gemini Live 1 and Gemini Live Duplex 1, pushing natural real-time conversation capabilities, while Gemini Titanium is being used for frontier cybersecurity red-teaming, finding 140 unknown Chromium vulnerabilities",
+    "Meta releases Muse Ember 1.1, a new generative model, as AI labs race to deliver headline moments during the holiday break",
+    "A new arXiv paper proposes treating the prompt cache as a third distinct category of agent context alongside memory and skills, with practical cost implications for production agent deployments"
+  ],
+  "sections": {
+    "Research": [
+      {
+        "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+        "summary": "This paper argues that for long-running production agents, the prompt cache is a distinct and cost-critical context category separate from memory (what the agent knows) and skills (how it works). Drawing on 206,753 model calls and 14,022 sessions from a real developer workspace, it shows that input costs are dominated by cache behavior—offering a concrete framework for reducing inference costs in deployed agent systems.",
+        "url": "https://arxiv.org/abs/2612.25352",
+        "source": "arXiv",
+        "published": "2026-12-17T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Inference"
+        ],
+        "affiliations": []
+      },
+      {
+        "title": "Calibrating Agentic LLMs for Clinical Prediction",
+        "summary": "While agentic LLMs show strong discrimination in clinical prediction tasks, this paper reveals a critical gap: their calibration—whether predicted probabilities actually reflect true clinical risk—is poorly understood and rarely evaluated. Poor calibration is a significant barrier to deployment in high-stakes medical settings, and the authors provide empirical analysis and recommendations for addressing this in real-world clinical AI pipelines.",
+        "url": "https://arxiv.org/abs/2612.25160",
+        "source": "arXiv",
+        "published": "2026-12-17T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Evaluation",
+          "Application"
+        ],
+        "affiliations": [
+          "Cornell University",
+          "Carnegie Mellon University"
+        ]
+      },
+      {
+        "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
+        "summary": "This benchmark evaluates frontier AI agents on open-ended computer architecture design tasks, a domain requiring deep technical reasoning and long-horizon planning. Results reveal significant gaps between current agent capabilities and expert-level performance, providing useful signal for teams building AI-assisted engineering tools.",
+        "url": "https://arxiv.org/abs/2612.21142",
+        "source": "Hacker News",
+        "published": "2026-12-16T20:19:19.000Z",
+        "keywords": [
+          "Agents",
+          "Benchmarks",
+          "Evaluation"
+        ],
+        "affiliations": [
+          "Harvard University",
+          "Columbia University",
+          "Brown University",
+          "Stanford University",
+          "Massachusetts Institute of Technology"
+        ]
+      },
+      {
+        "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+        "summary": "This paper addresses the scalability bottleneck in evaluating scientific AI agents: creating detailed task-specific rubrics is expensive and hard to scale. The authors build a self-improving rubric-generation agent that automates this process for ML paper reproduction benchmarks, reducing reliance on hand-crafted prompts and enabling cheaper, scalable evaluation pipelines for long-horizon agentic workflows.",
+        "url": "https://arxiv.org/abs/2612.25198",
+        "source": "arXiv",
+        "published": "2026-12-17T05:00:00.000Z",
+        "keywords": [
+          "Evaluation",
+          "Agents"
+        ],
+        "affiliations": [
+          "Meta"
+        ]
+      }
+    ],
+    "Tools": [
+      {
+        "title": "Muse Ember 1.1",
+        "summary": "Meta has released Muse Ember 1.1, an updated generative AI model available via the Meta AI developer portal. The release adds to the increasingly competitive landscape of generative models available to developers, with implications for teams building creative and content-generation applications.",
+        "url": "https://dev.meta.ai/models/muse-ember",
+        "source": "Hacker News",
+        "published": "2026-12-16T20:31:53.000Z"
+      },
+      {
+        "title": "NotebookLM Immersive Audio Overviews Now Rolling Out",
+        "summary": "Google's NotebookLM is rolling out Immersive Audio Overviews, upgrading its AI podcast feature with music, sound effects, and support for up to 10 configurable hosts with defined roles. This enhancement is now available to Pro and Ultra users on mobile and web, expanding the tool's utility for teams using it to synthesize and communicate complex information.",
+        "url": "https://x.com/joshwoodward/status/2133262953063534669",
+        "source": "X (@joshwoodward)",
+        "published": "2026-12-16T18:08:16.000Z"
+      }
+    ],
+    "Industry News": [
+      {
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "summary": "Google DeepMind has launched Gemini Live 1 and Gemini Live Duplex 1, models designed for real-time, natural spoken conversation. This signals a push toward more capable voice-native AI products and raises the bar for developers building conversational interfaces and voice agents.",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "source": "Google DeepMind",
+        "published": "2026-12-16T20:03:38.000Z"
+      },
+      {
+        "title": "Gemini Titanium: Frontier Blue/Red Team Cybersecurity",
+        "summary": "Google's Gemini Titanium model is being applied to offensive and defensive cybersecurity, reportedly identifying 140 previously unknown vulnerabilities in Chromium. Access is currently restricted to approved partners, but this signals that frontier models are reaching a capability threshold relevant for security tooling and responsible disclosure workflows.",
+        "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+        "source": "Latent Space",
+        "published": "2026-12-17T08:45:17.000Z"
+      },
+      {
+        "title": "An AI Agent Walks Into a Bank — Practical AI Podcast on Agentic Finance",
+        "summary": "NVIDIA's Global Head of Banking and Insurance joins the Practical AI podcast to discuss how financial institutions are approaching permissioning and control for AI agents—specifically how to constrain spending authority and action scope in high-stakes environments. This is a timely discussion for teams building agents that interact with financial or regulated systems.",
+        "url": "https://share.transistor.fm/s/687949d4",
+        "source": "Practical AI",
+        "published": "2026-12-17T10:00:00.000Z"
+      },
+      {
+        "title": "Safe AI Act Would Make Frontier Open-Weight Models Infeasible",
+        "summary": "A proposed U.S. legislative bill (the Safe AI Act) contains provisions that critics argue would effectively prohibit the release of frontier open-weight models. If passed, this would have major implications for the open-source AI ecosystem, constraining options for developers and organizations that rely on locally-deployed models for cost, privacy, or customization reasons.",
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "source": "Hacker News",
+        "published": "2026-12-17T02:59:38.000Z"
+      }
+    ]
+  }
+}
