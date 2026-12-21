@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-21",
+  "tldr": [
+    "Anthropic faces significant public backlash over 'Rattle' initiative allegedly designed to restrict ML research, sparking debate about open vs. closed AI development",
+    "EY study finds AI value is being lost at enterprises where workflows haven't been redesigned around AI capabilities — a key signal for AI product builders",
+    "OpenAI, Google, and Thinking Machines all released live duplex AI interaction models in the same week, marking a competitive inflection point in real-time AI"
+  ],
+  "sections": {
+    "Research": [
+      {
+        "title": "LLMs Judge You Harshly When You Speak Figuratively",
+        "summary": "Researchers found that LLM-based judges deliver harsher moral verdicts when questions are phrased using figurative language (metaphor, hyperbole, simile, sarcasm), even when human annotators confirm the meaning is preserved. This systematic bias has direct implications for any product using LLMs as evaluators or decision-makers — user phrasing style alone can skew AI judgments in ways that are invisible to developers.",
+        "url": "https://arxiv.org/abs/2612.29571",
+        "source": "arXiv",
+        "published": "2026-12-21T05:00:00.000Z",
+        "keywords": [
+          "Evaluation",
+          "Benchmarks"
+        ],
+        "affiliations": [
+          "University of Cincinnati"
+        ]
+      },
+      {
+        "title": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
+        "summary": "This paper shows that shorter chain-of-thought responses can emerge implicitly from training structure — specifically by grouping multiple questions under shared time budgets — without explicit length penalties or distillation. This is a practical approach for teams deploying reasoning models where inference latency and cost are constraints, as it avoids complex architectural changes.",
+        "url": "https://arxiv.org/abs/2612.29871",
+        "source": "arXiv",
+        "published": "2026-12-21T05:00:00.000Z",
+        "keywords": [
+          "Reasoning",
+          "Inference",
+          "Training"
+        ],
+        "affiliations": [
+          "University of Wisconsin--Madison"
+        ]
+      },
+      {
+        "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+        "summary": "KNIT addresses a key failure mode in RAG pipelines for multi-hop questions: the 'bridge' passage that links evidence chains is often ranked below the top-k cutoff because it doesn't match the query directly. The proposed method recovers these missing passages, which is actionable for teams building RAG systems over complex knowledge bases where multi-hop reasoning is required.",
+        "url": "https://arxiv.org/abs/2612.30020",
+        "source": "arXiv",
+        "published": "2026-12-21T05:00:00.000Z",
+        "keywords": [
+          "RAG",
+          "Reasoning"
+        ],
+        "affiliations": [
+          "Monash University"
+        ]
+      },
+      {
+        "title": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data",
+        "summary": "A study on 15,000+ LLM-extracted materials science records finds that while deterministic physics rules correctly flag errors, asking the LLM to 'repair' those failures actually introduces fabricated data at high rates. This is a critical warning for AI-assisted database construction pipelines in any domain: LLM self-repair loops can silently corrupt data quality rather than improve it.",
+        "url": "https://arxiv.org/abs/2612.29853",
+        "source": "arXiv",
+        "published": "2026-12-21T05:00:00.000Z",
+        "keywords": [
+          "Application",
+          "Evaluation"
+        ],
+        "affiliations": [
+          "FPT University"
+        ]
+      },
+      {
+        "title": "When Does Reranking Resolve Conflicts in Conversational Memory?",
+        "summary": "MemReranker-4B is shown to significantly improve answer accuracy in conversational memory systems by better handling temporally conflicting retrieved passages — raising correct answers by ~12% over hybrid fusion baselines on LongMemEval-S. For teams building long-horizon chat agents or memory-augmented assistants, targeted reranking for temporal conflict resolution is a practical near-term improvement.",
+        "url": "https://arxiv.org/abs/2612.30091",
+        "source": "arXiv",
+        "published": "2026-12-21T05:00:00.000Z",
+        "keywords": [
+          "RAG",
+          "Agents"
+        ],
+        "affiliations": [
+          "The Chinese University of Hong Kong",
+          "Macao Polytechnic University",
+          "University of Electronic Science and Technology of China"
+        ]
+      }
+    ],
+    "Tools": [
+      {
+        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "summary": "Hugging Face released LoRA adapters for Qwen4 that enable efficient agentic coding across different reasoning levels without full fine-tuning. This is immediately useful for developers building coding agents who want to tune Qwen4 models cost-effectively for specific task complexity levels.",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "source": "Hugging Face",
+        "published": "2026-12-18T00:00:00.000Z"
+      },
+      {
+        "title": "Mathematical Proof Discovery with Gemini",
+        "summary": "Google Research published details on using Gemini for automated mathematical proof discovery, demonstrating capabilities in formal theorem proving. This is relevant for AI product builders targeting scientific, engineering, or formal verification domains where symbolic reasoning is a bottleneck.",
+        "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+        "source": "Google AI",
+        "published": "2026-12-18T19:40:00.000Z"
+      }
+    ],
+    "Industry News": [
+      {
+        "title": "Anthropic's 'Rattle' Initiative Accused of Restricting ML Research",
+        "summary": "A widely circulated Twitter thread alleges that Anthropic deliberately designed its 'Rattle' initiative to prevent external ML research, drawing 290+ upvotes and 95 comments on HN. This follows a separate high-profile public criticism from Mistral's Arthur Mensch accusing Anthropic of hypocrisy around open research — together these represent a significant reputational moment for Anthropic that could affect enterprise trust and developer community sentiment.",
+        "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+        "source": "Hacker News",
+        "published": "2026-12-21T03:09:08.000Z"
+      },
+      {
+        "title": "EY Study Finds AI Value Is Lost Where Work Hasn't Been Redesigned",
+        "summary": "A major EY survey finds that AI adoption is widespread but value realization is blocked when organizations deploy AI tools without redesigning underlying workflows and roles. For AI consultants and product builders, this validates the importance of change management and workflow redesign as a service layer alongside AI tool deployment.",
+        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+        "source": "Hacker News",
+        "published": "2026-12-21T01:58:31.000Z"
+      },
+      {
+        "title": "Live Duplex AI: OpenAI, Google, and Thinking Machines Release Real-Time Interaction Models in Three Days",
+        "summary": "OpenAI, Google, and Thinking Machines all shipped live duplex (real-time bidirectional) AI interaction models within a single week, signaling a competitive race to own the real-time voice and interaction layer. For product builders, this rapid convergence means live interaction capabilities are becoming a commodity feature to plan around, not a differentiator to wait for.",
+        "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+        "source": "Latent Space",
+        "published": "2026-12-19T06:17:33.000Z"
+      },
+      {
+        "title": "Databricks Open-Sources Unity Ontology: The Context Layer for Enterprise Agents",
+        "summary": "Databricks open-sourced Unity Ontology, the semantic context layer powering its Genie enterprise AI agents, as part of its broader Data + AI platform strategy. This is significant for teams building enterprise data agents, as it provides an open foundation for structured business context and could become an interoperability standard across the agentic stack.",
+        "url": "https://latent.space/p/databricks-unity-ontology/",
+        "source": "Latent Space",
+        "published": "2026-12-18T17:59:00.000Z"
+      },
+      {
+        "title": "Epic Games Prohibits AI Models from Training on Their Content",
+        "summary": "Epic Games updated its Terms of Service to explicitly prohibit use of its content for AI model training. This is part of a growing wave of content owner restrictions that narrows the data available for training models in gaming, creative, and entertainment domains — a trend AI product builders depending on broad data licensing need to track carefully.",
+        "url": "https://legal.epicgames.com/epicgames/tos/preview",
+        "source": "Hacker News",
+        "published": "2026-12-21T09:38:13.000Z"
+      },
+      {
+        "title": "Schumer: AI Guardrails Will Top Democrats' Agenda in New Congress",
+        "summary": "Senate Minority Leader Chuck Schumer signaled that AI regulation will be a top legislative priority for Democrats in the incoming Congress. For AI product and service builders, this increases the probability of federal AI governance frameworks taking shape in 2027, making compliance readiness a near-term strategic consideration.",
+        "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
+        "source": "Hacker News",
+        "published": "2026-12-21T03:37:25.000Z"
+      }
+    ]
+  },
+  "edition": "weekend",
+  "dateRange": "Dec 18–21"
+}
