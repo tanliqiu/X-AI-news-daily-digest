@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-22",
+  "tldr": [
+    "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, claiming SOTA performance with a 10x reduction in cost of intelligence, while a #DeClaude controversy erupts over pretraining safeguards blocking legitimate security work",
+    "Liquid AI's DFlash2 speculative decoding drafters deliver up to 4.5x inference speedup for LFM3 models on consumer hardware including laptops and phones",
+    "Y Combinator reports YC-batch companies routinely hitting $2M ARR within the 3-month program, attributing the shift entirely to AI-accelerated development and agent-first product design"
+  ],
+  "sections": {
+    "Research": [],
+    "Tools": [
+      {
+        "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "summary": "Liquid AI has released DFlash2, a speculative decoding drafter that accelerates their LFM3 models by up to 4.5x on consumer devices such as laptops and phones. The technique reduces latency without degrading output quality, making on-device deployment of capable models significantly more practical. This is directly relevant for teams building low-latency or offline AI applications on edge hardware.",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "source": "Hugging Face",
+        "published": "2026-12-21T18:12:39.000Z"
+      },
+      {
+        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "summary": "NVIDIA demonstrates an end-to-end pipeline for controlling a physical robot (Microduck) via natural language prompts, using Isaac Sim for simulation and a Jetson Orin Nano for edge inference. The workflow bridges LLM-based task planning with real-world robotic execution, providing a concrete reference architecture for agentic robotics products. Practitioners building embodied AI or industrial automation systems can use this as a starting point for sim-to-real pipelines.",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "source": "Hugging Face",
+        "published": "2026-12-21T17:08:49.000Z"
+      }
+    ],
+    "Industry News": [
+      {
+        "title": "Claude Opus 5.6 and Sonnet 5.6 deliver SOTA performance with 10x cost reduction, amid #DeClaude controversy",
+        "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6, positioning Opus as the new state-of-the-art LLM while both models bring a reported 10x drop in the cost of intelligence — a major shift for teams building cost-sensitive AI products. Simultaneously, a #DeClaude backlash is growing among developers frustrated by pretraining safeguards that block legitimate use cases like security audits on one's own systems, illustrated by a viral post about Claude refusing to complete an XSS audit. The controversy signals that safety guardrails are now a meaningful product differentiation factor as developers weigh switching costs to competing coding assistants.",
+        "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+        "source": "Latent Space",
+        "published": "2026-12-22T03:18:21.000Z"
+      },
+      {
+        "title": "Anthropic updates Claude's model spec with expanded coverage of autonomous behavior",
+        "summary": "Anthropic researcher Amanda Askell announced a revised, shorter version of Claude's constitutional spec that more explicitly addresses autonomous and agentic behavior. The update includes a public feedback form, signaling Anthropic's intent to treat the spec as a living document shaped by community input. For builders deploying Claude in agentic workflows, understanding the updated norms around autonomous action is essential for anticipating model behavior and compliance constraints.",
+        "url": "https://x.com/AmandaAskell/status/2135103250059989411",
+        "source": "X (@AmandaAskell)",
+        "published": "2026-12-21T20:00:57.000Z"
+      },
+      {
+        "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman",
+        "summary": "YC partner Jared Friedman describes how AI-accelerated development has enabled batch companies to reach $2M ARR within the three-month program — something he says was essentially impossible before AI coding tools. YC has shipped more code in the past nine months than in its first twenty years combined, and Friedman argues the next large market opportunity is building products and infrastructure for agents as economic actors rather than for human end users. Applied AI consultants and founders should take note of the shift in YC's thesis toward agent-native businesses.",
+        "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+        "source": "Latent Space",
+        "published": "2026-12-21T19:58:55.000Z"
+      }
+    ]
+  }
+}
