@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-23",
+  "tldr": [
+    "METR publishes independent assessment of Anthropic's agent control and monitoring systems, a significant safety milestone for agentic AI deployment",
+    "Google DeepMind details real-time security oversight architecture for AI agents, addressing prompt injection and misuse risks",
+    "Anthropic's Claude 5.6 drops guaranteed JSON outputs, forcing developers to rethink structured-output pipelines"
+  ],
+  "sections": {
+    "Research": [],
+    "Tools": [
+      {
+        "title": "Claude 3D Builds Now in Beta",
+        "summary": "Anthropic has launched Claude 3D Builds in beta for Pro, Max, and Ultra subscribers, enabling users to generate 3D designs and objects directly from natural language prompts. This expands Claude's generative capabilities beyond text and code into spatial/3D output, opening new use cases for product design, visualization, and creative workflows.",
+        "url": "https://x.com/claudeai/status/2135497814029594905",
+        "source": "X (@claudeai)",
+        "published": "2026-12-22T22:08:49.000Z"
+      }
+    ],
+    "Industry News": [
+      {
+        "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+        "summary": "METR published an independent evaluation of Anthropic's internal systems for controlling and monitoring AI agents, representing one of the first third-party audits of an AI lab's agentic safety infrastructure. The assessment is highly relevant for teams building on Claude-based agents, as it provides external validation (or caveats) on the reliability of Anthropic's safeguards. Builders deploying agentic workflows should review the findings to inform their own risk and compliance posture.",
+        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "source": "Hacker News",
+        "published": "2026-12-23T06:40:37.000Z"
+      },
+      {
+        "title": "Anthropic's Claude 5.6 Removes Guaranteed JSON Outputs",
+        "summary": "Anthropic has announced that Claude 5.6 no longer guarantees structured JSON outputs, and will bill users even when the model fails to produce valid JSON. This is a significant breaking change for developers who rely on structured-output modes for downstream parsing and automation pipelines. Teams using Claude for data extraction or API integrations will need to implement robust validation and fallback logic.",
+        "url": "https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "source": "Hacker News",
+        "published": "2026-12-23T06:37:11.000Z"
+      },
+      {
+        "title": "Bringing Real-Time Security Oversight to AI Agents",
+        "summary": "Google DeepMind describes its architecture for a dedicated security oversight agent that monitors other AI agents in real time, designed to detect prompt injection, data exfiltration attempts, and policy violations. The post outlines practical patterns for sandboxing and monitoring agentic systems, which are directly applicable to production multi-agent deployments. This signals a maturing discipline around agent security that AI product teams should factor into their infrastructure planning.",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "source": "Google DeepMind",
+        "published": "2026-12-22T14:02:46.000Z"
+      },
+      {
+        "title": "Security Vulnerabilities Found in PewDiePie's Odysseus AI Workspace",
+        "summary": "Endor Labs discovered two security vulnerabilities in a public AI workspace built by PewDiePie, highlighting how consumer-facing AI products can expose sensitive data and attack surfaces even when built by high-profile creators. The findings serve as a practical reminder that AI workspace configurations—especially those using third-party integrations—require security review before public exposure. Developers building or white-labeling AI workspace products should audit for similar credential and prompt-injection leakage patterns.",
+        "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+        "source": "Hacker News",
+        "published": "2026-12-23T11:41:05.000Z"
+      },
+      {
+        "title": "Google Deletes Blog Post on AI Search and Publisher Traffic Declines",
+        "summary": "Google removed a blog post acknowledging the relationship between AI-powered search features and declining referral traffic to publishers, citing an \"editorial lapse.\" The incident underscores the tension between AI search monetization and the broader web ecosystem, a dynamic that AI product builders relying on search-driven distribution need to monitor closely. It also raises transparency concerns about how major platforms communicate the downstream effects of their AI deployments.",
+        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "source": "Hacker News",
+        "published": "2026-12-23T06:40:41.000Z"
+      },
+      {
+        "title": "The $100M Market for Your Company's Data — OpenHands and Micro1",
+        "summary": "A Latent Space newsletter piece covers the emerging market for proprietary company data, with one founder receiving $25K for their codebase and OpenHands reportedly being pursued for acquisition by one of its largest enterprise customers. This reflects a broader trend of AI labs and enterprises aggressively acquiring data assets and specialized AI tooling rather than building from scratch. AI product teams with unique datasets or workflows should recognize the growing strategic value of their data and IP.",
+        "url": "https://latent.space/p/ainews-openhands-micro1/",
+        "source": "Latent Space",
+        "published": "2026-12-23T07:44:11.000Z"
+      }
+    ]
+  }
+}
