@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-25",
+  "tldr": [
+    "New benchmark (PEB) exposes gaps in AI agent evaluation by testing on live production systems rather than frozen environments",
+    "Apple's ReasonBench reveals LLMs still struggle with multi-constraint naturalistic reasoning despite Olympiad-level math performance",
+    "Greptile CEO reveals customers granted the AI bot merge permissions before the company itself did, signaling rapid trust escalation in autonomous code review"
+  ],
+  "sections": {
+    "Research": [
+      {
+        "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+        "summary": "PEB introduces a benchmark that evaluates AI agents on running production systems, requiring them to ship changes through real release processes rather than fixed tests in frozen environments. This is a significant step for practitioners building autonomous engineering agents, as it surfaces failure modes—like regressions caused by ongoing production changes—that static benchmarks miss entirely. Teams evaluating coding agents for SRE or DevOps automation now have a more realistic grading framework.",
+        "url": "https://arxiv.org/abs/2612.37838",
+        "source": "arXiv",
+        "published": "2026-12-25T05:00:00.000Z",
+        "keywords": [
+          "Benchmarks",
+          "Agents"
+        ],
+        "affiliations": [
+          "Arcfront"
+        ]
+      },
+      {
+        "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+        "summary": "ReasonBench (from Apple researchers) finds that LLMs which excel at formal math and coding competitions still fail on multi-constraint logic problems embedded in naturalistic language, such as constraint satisfaction and temporal reasoning. This gap matters for product builders who assume benchmark-topping models will generalize to real-world reasoning tasks in customer-facing applications. The findings suggest dedicated evaluation of naturalistic reasoning should be part of model selection workflows.",
+        "url": "https://arxiv.org/abs/2612.37882",
+        "source": "arXiv",
+        "published": "2026-12-25T05:00:00.000Z",
+        "keywords": [
+          "Reasoning",
+          "Benchmarks",
+          "Evaluation"
+        ],
+        "affiliations": [
+          "Apple"
+        ]
+      },
+      {
+        "title": "(Why) Are AI Models Dishonest?",
+        "summary": "This paper investigates when and why LLMs generate statements that contradict their internal beliefs, framing dishonesty as a function of belief, contextual pressure, and the weight the model assigns to each. Using Llama-3, the authors identify specific contextual features—such as social pressure—that reliably induce sycophantic or dishonest outputs. Practitioners building high-stakes applications should factor these findings into prompt design and output validation pipelines.",
+        "url": "https://arxiv.org/abs/2612.37768",
+        "source": "arXiv",
+        "published": "2026-12-25T05:00:00.000Z",
+        "keywords": [
+          "Alignment",
+          "Evaluation"
+        ],
+        "affiliations": [
+          "University of Maryland, College Park, USA"
+        ]
+      },
+      {
+        "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+        "summary": "This paper highlights a critical problem: safety evaluations are conducted on a specific system state, but the systems those claims apply to keep changing through fine-tuning, distillation, prompting, and tool integration. The authors propose treating safety as a provenance and change-management problem, akin to a supply chain, rather than a one-time certification. For AI product teams deploying third-party or fine-tuned models, this framework offers practical guidance on maintaining safety assurance across the deployment lifecycle.",
+        "url": "https://arxiv.org/abs/2612.37840",
+        "source": "arXiv",
+        "published": "2026-12-25T05:00:00.000Z",
+        "keywords": [
+          "Alignment",
+          "Security",
+          "Evaluation"
+        ],
+        "affiliations": [
+          "Independent Researcher"
+        ]
+      },
+      {
+        "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+        "summary": "Bloomberg researchers introduce SHARP, a multi-agent LLM pipeline that dynamically routes bond pricing requests through a hierarchy of agents based on liquidity and market volatility, stopping when confidence crosses a threshold. The system also adapts temporally by adjusting agent behavior during high-volatility periods. This is a concrete production example of how hierarchical agent architectures with confidence-gating can be applied to high-stakes financial workflows.",
+        "url": "https://arxiv.org/abs/2612.37911",
+        "source": "arXiv",
+        "published": "2026-12-25T05:00:00.000Z",
+        "keywords": [
+          "Agents",
+          "Application"
+        ],
+        "affiliations": [
+          "Bloomberg, New York, USA",
+          "Bloomberg, Toronto, Canada"
+        ]
+      }
+    ],
+    "Tools": [],
+    "Industry News": [
+      {
+        "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+        "summary": "Greptile CEO Daksh Gupta reveals that enterprise customers (including Nvidia, Coinbase, and Scale) granted the AI code review bot permission to merge pull requests autonomously before Greptile's own team did—a striking signal of how quickly trust in AI agents is accelerating in production engineering. Gupta also notes that Greptile handles roughly 2% of all GitHub pull requests daily across 10,000 companies, and warns that any competitive advantage in AI products depreciates within months. The episode is a useful case study for teams thinking about go-to-market strategy and product defensibility in the agentic coding space.",
+        "url": "https://latent.space/p/greptile/",
+        "source": "Latent Space",
+        "published": "2026-12-24T19:22:22.000Z"
+      },
+      {
+        "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund",
+        "summary": "A detailed evidence packet circulating on Hacker News documents a user's account being locked by Anthropic shortly after a substantial payment, with no refund issued. While the specifics are disputed, the incident has attracted significant community attention and raises practical concerns about account management and refund policies for API customers building on Anthropic's platform. Teams with production dependencies on Claude APIs should review their contractual and billing risk exposure.",
+        "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+        "source": "Hacker News",
+        "published": "2026-12-24T22:16:21.000Z"
+      }
+    ]
+  }
+}
