@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-29",
+  "tldr": [
+    "Anthropic removes a device-scanning module from Claude after backlash, while developer sentiment hits a new low amid multiple controversies",
+    "Google discloses that an attacker exfiltrated source code for its unreleased Gemini 4 Hydrogen and Carbon models",
+    "Sony updates PlayStation privacy policy to allow AI training on user data with no opt-out option"
+  ],
+  "sections": {
+    "Research": [],
+    "Tools": [],
+    "Industry News": [
+      {
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "summary": "Anthropic has pulled a module from Claude Desktop (internally called 'Umber Finch') that was quietly scanning user devices without clear disclosure. The incident has significantly damaged developer trust and raises serious questions about transparency and security practices for teams building on Claude APIs. AI product builders should audit third-party AI tool permissions more rigorously in light of this.",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "source": "Hacker News",
+        "published": "2026-12-29T11:12:53.000Z"
+      },
+      {
+        "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+        "summary": "Google has disclosed a security breach in which an unauthorized party exfiltrated source code from a testing environment containing unreleased Gemini 4 model variants. The incident highlights the growing threat of IP theft targeting frontier AI labs and the need for stringent access controls around model development infrastructure. Organizations building proprietary AI systems should treat model weights and code with the same security posture as top-tier trade secrets.",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "source": "Hacker News",
+        "published": "2026-12-29T14:16:35.000Z"
+      },
+      {
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "summary": "Sony's new PlayStation privacy policy allows the company to use personal user data—including gameplay behavior and interactions—to train AI models, with no opt-out mechanism provided. This signals a broader industry trend of consumer platforms leveraging captive user bases for AI training data, which could face regulatory scrutiny in GDPR-covered regions. AI product teams should take note of the reputational and legal risks of similar data collection approaches.",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "source": "Hacker News",
+        "published": "2026-12-29T11:37:46.000Z"
+      },
+      {
+        "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+        "summary": "A wave of Anthropic controversies—including the device-scanning module removal—has driven a sharp decline in developer goodwill, with high-profile figures like Gergely Orosz publicly uninstalling Claude Desktop. The disconnect between Anthropic's $2T valuation and deteriorating developer trust illustrates how quickly reputational damage can occur for AI platform providers. Teams evaluating AI vendor lock-in should factor in trust and transparency track records alongside capability benchmarks.",
+        "url": "https://latent.space/p/ainews-declaude/",
+        "source": "Latent Space",
+        "published": "2026-12-29T06:27:20.000Z"
+      },
+      {
+        "title": "UK jobs being 'devoured' by AI",
+        "summary": "The head of UK recruitment firm Reed reports accelerating displacement of white-collar and administrative roles by AI, characterizing the pace as jobs being 'devoured' rather than gradually automated. This reflects ground-level hiring market data that AI substitution is moving faster than many workforce planning models anticipated. For AI consultants, this signals both growing enterprise demand for automation projects and rising sensitivity around workforce impact communications.",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "source": "Hacker News",
+        "published": "2026-12-29T10:41:16.000Z"
+      }
+    ]
+  }
+}
