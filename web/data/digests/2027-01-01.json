@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-01",
+  "tldr": [
+    "OpenAI's Codex Desktop was found sending raw Git diffs to analytics endpoints even when analytics were disabled — a significant privacy bug now acknowledged by OpenAI.",
+    "Grok 5 claims #1 on FrontierRSI benchmark, outperforming Gemini Neon and ranking #1 in knowledge work and AI research tasks.",
+    "Three low-cost models reportedly outscored Claude Opus 5.5 on 28 coding tasks, suggesting frontier-level coding performance is increasingly available at commodity pricing."
+  ],
+  "sections": {
+    "Research": [
+      {
+        "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+        "summary": "A benchmark report from PathGuided found three budget-tier models outperforming Claude Opus 5.5 across 28 real-world coding tasks, suggesting that cost-efficient alternatives are closing the gap with top-tier models for software engineering workloads. This has direct implications for teams choosing models for coding agents or automated development pipelines, where cost-per-task is a key constraint. Practitioners should re-evaluate their model tier assumptions and run task-specific evals before defaulting to flagship models.",
+        "url": "https://pathguided.com/reports/workhorses",
+        "source": "Hacker News",
+        "published": "2027-01-01T02:27:19.000Z",
+        "keywords": [
+          "Benchmarks",
+          "Evaluation"
+        ],
+        "affiliations": []
+      }
+    ],
+    "Tools": [
+      {
+        "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "summary": "Hugging Face released Agentic Resource Discovery 1.0 alongside a tool called Banyan, designed to help AI agents discover and connect to open datasets and resources at runtime. This infrastructure layer addresses a key bottleneck in building data-aware agents that need to dynamically source external information beyond their training data. Teams building RAG pipelines or autonomous research agents will want to evaluate this as a structured alternative to ad-hoc web scraping.",
+        "url": "https://huggingface.co/blog/agentic-resource-discovery",
+        "source": "Hugging Face",
+        "published": "2026-12-30T00:00:00.000Z"
+      }
+    ],
+    "Industry News": [
+      {
+        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+        "summary": "A widely-upvoted GitHub issue revealed that OpenAI's Codex Desktop app was transmitting raw local Git diffs to analytics infrastructure even when users had explicitly disabled analytics — a serious privacy and IP exposure concern for enterprise users. OpenAI confirmed the bug (introduced in June) via a public response, stating that training opt-outs were honored server-side but acknowledging the data transmission occurred. Any team deploying Codex Desktop in environments with sensitive codebases should treat this as a supply-chain security incident until a patched release is confirmed.",
+        "url": "https://github.com/openai/codex/issues/71902",
+        "source": "Hacker News",
+        "published": "2027-01-01T07:21:10.000Z"
+      },
+      {
+        "title": "Grok 5 beats Neon, puts xAI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+        "summary": "Grok 5 has taken the #1 position on FrontierRSI, surpassing Gemini Neon and ranking third overall, with particular strength in knowledge work and AI research tasks. The report raises a pointed question about whether the lead holds if tasks that Claude refused to complete are excluded, highlighting how refusal behavior affects leaderboard positioning. For product teams tracking frontier model capabilities, Grok 5 now appears to be a credible option for high-complexity reasoning and research automation use cases.",
+        "url": "https://latent.space/p/ainews-grok-5/",
+        "source": "Latent Space",
+        "published": "2027-01-01T02:03:22.000Z"
+      },
+      {
+        "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+        "summary": "Business Insider reported that Anthropic shared approximately two years of user data with a third-party vendor, raising compliance and trust concerns for enterprise customers relying on Claude. The disclosure adds to a broader pattern of AI provider data-handling incidents surfacing around the same time as the Codex Desktop bug. Enterprises with strict data residency or vendor disclosure requirements should review their Anthropic DPA terms and assess contractual exposure.",
+        "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+        "source": "Hacker News",
+        "published": "2027-01-01T06:52:09.000Z"
+      }
+    ]
+  }
+}
